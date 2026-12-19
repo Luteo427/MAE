@@ -1,0 +1,31 @@
+[package]
+name = "mae"
+version = "0.2.0"
+edition = "2024"
+default-run = "mae"
+
+[[bin]]
+name = "mae"
+path = "src/mae_main.rs"
+
+[lib]
+path = "src/mae_lib.rs"
+crate-type = ["rlib"]
+
+[dependencies]
+egui = "0.31"
+egui-wgpu = { version = "0.31", features = ["winit"] }
+egui-winit = { version = "0.31", default-features = false }
+tempfile = "3"
+winit = "0.30"
+pollster = "0.4"
+rodio = { version = "0.20", default-features = false, features = ["mp3", "vorbis"] }
+hound = "3.5"
+serde = { version = "1", features = ["derive"] }
+ron = "0.8"
+rfd = { version = "0.15", default-features = false }
+
+flate2 = "1"
+bytemuck = "1"
+[target.'cfg(windows)'.dependencies]
+memmap2 = "0.9"

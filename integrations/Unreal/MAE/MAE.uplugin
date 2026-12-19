@@ -1,0 +1,1 @@
+{"FileVersion":3,"Version":2,"VersionName":"0.2.0","FriendlyName":"MAE Audio","Category":"Audio","Description":"MAE bank playback and Blueprint controls","SupportedTargetPlatforms":["Win64"],"Modules":[{"Name":"MAE","Type":"Runtime","LoadingPhase":"Default","PlatformAllowList":["Win64"]}]}
